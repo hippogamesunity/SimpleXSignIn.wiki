@@ -106,7 +106,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 * When using deep linking for **Windows**, `Force Single Instance` should be enabled in `Player Settings`.
 * The App Store review team may reject your app with the reason "poor user experience" if you're using `Sign in with X` as a primary method. Implement [Sign in with Apple](https://docs.unity.com/ugs/manual/authentication/manual/platform-signin-apple) as a primary method or implement the functionality to create user accounts inside the app.
 * X may temporary block API calls if you make too many of them in a short period of time.
-* Refreshing access tokens doesn't work at the moment ([forum](https://devcommunity.x.com/t/refresh-token-expiring-with-offline-access-scope/168899/7). Also note that `offline.access` scope is required to receive refresh tokens.
+* Refreshing access tokens doesn't work at the moment ([community](https://devcommunity.x.com/t/refresh-token-expiring-with-offline-access-scope/168899/7)). Also note that `offline.access` scope is required to receive refresh tokens.
 * JWT are not supported by X.
 * You can't get user emails with X API v2 ([community](https://devcommunity.x.com/t/wheres-request-email-addresses-from-users-checkbox/167229/11)), even if `Request email from users` is set in `App permissions`.
 
