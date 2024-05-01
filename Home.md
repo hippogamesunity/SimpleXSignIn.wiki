@@ -1,4 +1,4 @@
-### Welcome to Simple XSign-In wiki!
+### Welcome to Simple X Sign-In wiki!
 The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows, macOS, Universal Windows Platform (UWP) and WebGL apps made with Unity.
 
 ### Benefits
