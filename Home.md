@@ -59,7 +59,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 	* Press `Save`
 5) Navigate to [Products](https://developer.twitter.com/en/portal/products) section and enable `X API v2`
 6) Return to Unity and configure `Resources/XAuthSettings.asset`
-	* Set `Client Id` and `Client Secret` obtained in step 2
+	* Set `Client Id` and `Client Secret` obtained in step 3
 	* Set `Custom Uri Scheme` (refer to `Preconditions`)
 	* Make sure `tweet.read` and `users.read` added to `Access Scopes`
 
