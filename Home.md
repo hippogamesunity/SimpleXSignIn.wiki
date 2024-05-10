@@ -92,7 +92,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 * You can use this asset with `async` methods, just refer to `XAuthAsync.cs` for examples
 
 ### Can I trust Authorization Middleware? Is it secure to use a 3rd party service?
-* `Authorization Middleware` can't exchange `code` for `access token` without knowing both `client secret` and `code verifier`. Only the app itself can exchange `code` for `access token`.
+* `Authorization Middleware` can't exchange `code` for `access token` without knowing `Client Secret`. Only the app itself can exchange `code` for `access token`.
 * You can implement your own trusted  `Authorization Middleware`. Please feel free to request ASP.NET source codes from me.
 * You can hire me to setup your own trusted `Authorization Middleware`.
 
