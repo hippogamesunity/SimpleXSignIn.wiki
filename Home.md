@@ -53,9 +53,9 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 4) Navigate to `User authentication settings`
 	* Set `App permissions` (`read` is recommended)
 	* Set `Type of App` (`Native App` is recommended)
-	* Set `App info > Callback URI / Redirect URL` (add `https://hippogames.dev/api/oauth/redirect` and `[Custom URI scheme]://oauth2/x` (replace scheme by yours)
+	* Set `App info > Callback URI / Redirect URL` (add `https://hippogames.dev/api/oauth/redirect` and `[Custom URI scheme]://oauth2/x` (replace the scheme by yours)
 	* Add Website URL (put yours, create a one pager if needed)
-	* Set `Organization name`, `Terms of service` and `Privacy policy (optional, but recommended)
+	* Set `Organization name`, `Terms of service` and `Privacy policy` (optional, but recommended)
 	* Press `Save`
 5) Navigate to [Products](https://developer.twitter.com/en/portal/products) section and enable `X API v2`
 6) Configure `Resources/XAuthSettings.asset`
