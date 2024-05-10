@@ -33,7 +33,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 * For **Android, iOS, macOS, Windows and Universal Windows Platform** (platforms that support deep linking):
 	- `Redirect URI` is a deep link which activates the app and provides `code` in URI parameters
 
-* Middleware flow for **WebGL** and **Editor** (the platform doesn't support deep linking and loopback):
+* Middleware flow for **WebGL** and **Editor** (platforms don't support deep linking and loopback):
 	- `OAuth Redirect` to `Authorization Middleware` is used to temporary save `code`
 	- The app obtains `code` from `Authorization Middleware` with a POST request
 	- Further workflow is the same (exchanging `code` for `access token`, requesting user data)
