@@ -93,8 +93,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 
 ### Can I trust Authorization Middleware? Is it secure to use a 3rd party service?
 * `Authorization Middleware` can't exchange `code` for `access token` without knowing `Client Secret`. Only the app itself can exchange `code` for `access token`.
-* You can implement your own trusted  `Authorization Middleware`. Please feel free to request ASP.NET source codes from me.
-* You can hire me to setup your own trusted `Authorization Middleware`.
+* It's recommended to deploy your own trusted `Authorization Middleware` to handle sensitive data. Please refer to [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) article.
 
 ### Notes
 * Don't use default credentials that come with the asset in production, they are for test purposes only and can be disabled/blocked
