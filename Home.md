@@ -49,7 +49,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 ### Setup steps
 1) Visit [X Developer Portal](https://developer.twitter.com/en/portal/dashboard) and register
 2) Create a new app if needed (there may be a default app already, just rename it)
-3) Go to `OAuth 2.0 Client ID and Client Secret`, copy and save them
+3) Go to `Keys and tokens > OAuth 2.0 Client ID and Client Secret`, copy and save them
 4) Navigate to `User authentication settings`
 	* Set `App permissions` (`read` is recommended)
 	* Set `Type of App` (`Native App` is recommended)
