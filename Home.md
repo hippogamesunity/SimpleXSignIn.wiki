@@ -13,7 +13,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 ### Terminology
 * `URI` is a uniform resource identifier.
 * `URL` is a uniform resource locator. URL is the subset of URI, it identifies the web address or location of a unique resource.
-* `Custom URI scheme` is the first part of URI before `:`, it's used to determine an app that should be activated with **deep linking**. The second part of a URI is `path`, it can be used to pass additional parameters to the app. For example, `simple.oauth:/oauth2/x` has `simple.oauth` scheme and `/oauth2/x` path. Note that `path` should begin with a single slash, which is different from regular HTTP URLs.
+* `Custom URI scheme` is the first part of URI before `:`, it's used to determine an app that should be activated with **deep linking**. The second part of a URI is `path`, it can be used to pass additional parameters to the app. For example, `simple.oauth:/oauth2/x` has `simple.oauth` scheme and `/oauth2/x` path.
 * `Protocol` for Universal Windows Platform is the same thing as `Custom URI scheme` for Android and iOS.
 * `OAuth` is [Open Authorization](https://oauth.net/) protocol.
 * X`Authorization Endpoint` is XOAuth service where users can safely sign in.
@@ -53,7 +53,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 4) Navigate to `User authentication settings`
 	* Set `App permissions` (`read` is recommended)
 	* Set `Type of App` (`Native App` is recommended)
-	* Set `App info > Callback URI / Redirect URL` (add `https://hippogames.dev/api/oauth/redirect` and `[Custom URI scheme]://oauth2/x` (replace the scheme by yours)
+	* Set `App info > Callback URI / Redirect URL` (add `https://hippogames.dev/api/oauth/redirect` and `[Custom URI scheme]://oauth2/x` (two slashes, replace the scheme by yours)
 	* Add Website URL (put yours, create a one pager if needed)
 	* Set `Organization name`, `Terms of service` and `Privacy policy` (optional, but recommended)
 	* Press `Save`
