@@ -100,10 +100,7 @@ The asset provides X (Twitter) sign-in with OAuth 2.0 for Android, iOS, Windows,
 * Check [Manual cancellation](https://github.com/hippogamesunity/SimpleXSignIn/wiki/Manual-cancellation) if needed
 
 ### Known issues
-* Some web browsers may block deep links by default. Test on another device or browser if redirecting doesn't happen.
-* For security reasons X may allow OAuth in trusted browsers only. Requests from embedded browsers (web views) and emulators may be blocked.
-* When using deep linking for **Windows**, `Force Single Instance` should be enabled in `Player Settings`.
-* The App Store review team may reject your app with the reason "poor user experience" if you're using `Sign in with X` as a primary method. Implement [Sign in with Apple](https://docs.unity.com/ugs/manual/authentication/manual/platform-signin-apple) as a primary method or implement the functionality to create user accounts inside the app.
+* [Common issues](https://github.com/hippogamesunity/SimpleSignIn/wiki/Common-issues)
 * X may temporary block API calls if you make too many of them in a short period of time.
 * Refreshing access tokens doesn't work at the moment ([community](https://devcommunity.x.com/t/refresh-token-expiring-with-offline-access-scope/168899/7)). Also note that `offline.access` scope is required to receive refresh tokens.
 * JWT are not supported by X.
